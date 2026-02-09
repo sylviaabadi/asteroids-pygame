@@ -1,3 +1,5 @@
+with open("game_events.jsonl", "a"):
+    pass
 import inspect
 import json
 import math
